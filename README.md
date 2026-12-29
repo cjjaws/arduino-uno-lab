@@ -10,8 +10,8 @@ My sandbox repository for learning microcontroller fundamentals, basic circuits,
 ## Sketches
 | Folder | Concept / Focus | Status |
 | :--- | :--- | :--- |
-| `lesson_04_...` | *This code made the LEDs in the circuit blink in morse code to indicate the letters SOS* | Complete |
-| `lesson_09_...` | *This code controls the variable brightness of an LED by outputting simulated intermediate voltages rather than simply toggling it fully ON or OFF* | Complete |
+| `Lesson4SOS` | *This code made the LEDs in the circuit blink in morse code to indicate the letters SOS* | Complete |
+| `AnalogWrites` | *This code controls the variable brightness of an LED by outputting simulated intermediate voltages rather than simply toggling it fully ON or OFF* | Complete |
 
 *Note: Tracking in Git began at Lesson 4/7. New lessons and standalone mini-projects will be added here as I work through them.*
 
